@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: arial, sans-serif;
+    background: #333;
+}
+header {
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+header .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+header ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+header ul li a:hover {
+    color: #66a6ff;
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    color: #333;
+}
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #333;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero button:hover {
+    background:  #66a6ff;
+}
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
+.about, .services {
+padding: 50px 20px;
+text-align: center;
+color: white;
+}
+.about h2, .services h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+} 
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.card {
+    background: rgb(252, 251, 254);
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 250px;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+.card i {
+    color: #66a6ff;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.contact {
+    padding: 50px 20px;
+    background: linear-gradient(120deg, #89f7fe,#66a6ff);
+    text-align: center;
+}
+.contact h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+.contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact input, .contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+}
+.contact textarea {
+    height: 120px;
+    resize: none;
+}
+.contact button {
+    padding: 12px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.contact button:hover {
+    background: #555;
+}
+@media (max-width:768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    header ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    .hero h1 {
+        font-size: 28px;
+    }
+    .hero p {
+        font-size: 18px;
+    }
+    .service-cards {
+        flex-direction: column;
+        align-items: center;
+
+    }
+    .card {
+        width: 90%;
+    }
+}
